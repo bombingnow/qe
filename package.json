@@ -1,5 +1,6 @@
 {
   "name": "qw",
+  "name": "qe",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -19,6 +20,8 @@
   },
   "homepage": "https://github.com/bombingnow/qe#readme",
   "dependencies": {
-    "bootstrap": "^5.3.9"
+    "bootstrap": "^5.3.9",
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
   }
 }
